@@ -2,4 +2,4 @@ When creating a new issue, there is apossibility to link the issue to a new bran
 
 Run the app by executing `uvicorn project.main:app --reload`
 
-When I stop I have two branches active branches apart from develop. One is for Mermaid and the other is for first sreps with fastapi. Beware of conflicts.
+Continue with development in todos_file branch, which has a linked issue.
